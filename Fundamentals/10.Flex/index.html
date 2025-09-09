@@ -1,0 +1,56 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flex</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body>
+    <h1>Flex</h1>
+    <div class="border m-10">
+        <ul class="flex ">
+            <li class="bg-teal-100 m-5 p-5">01</li>
+            <li class="bg-teal-100 m-5 p-5">02</li>
+            <li class="bg-teal-100 m-5 p-5">03</li>
+            <li class="bg-teal-100 m-5 p-5">04</li>
+            <li class="bg-teal-100 m-5 p-5">05</li>
+        </ul>
+    </div>
+    <hr>
+    <br>
+    <h1>Flex Direction</h1>
+    <div class="border m-10">
+        <ul class="flex flex-col">
+            <li class="bg-teal-100 m-5 p-5">01</li>
+            <li class="bg-teal-100 m-5 p-5">02</li>
+            <li class="bg-teal-100 m-5 p-5">03</li>
+            <li class="bg-teal-100 m-5 p-5">04</li>
+            <li class="bg-teal-100 m-5 p-5">05</li>
+        </ul>
+    </div>
+    <hr>
+    <br>
+    <h1>justify Content</h1>
+    <div class="border m-10">
+        <ul class="flex justify-end">
+            <li class="bg-teal-100 m-5 p-5 order-5">01</li>
+            <li class="bg-teal-100 m-5 p-5">02</li>
+            <li class="bg-teal-100 m-5 p-5">03</li>
+            <li class="bg-teal-100 m-5 p-5">04</li>
+            <li class="bg-teal-100 m-5 p-5 ">05</li>
+        </ul>
+    </div>
+    <h1>Grow&Shrink</h1>
+    <div class="border m-10">
+        <ul class="flex w-100">
+            <li class="bg-teal-100 m-5 p-5 flex-none">01</li>
+            <li class="bg-teal-100 m-5 p-5 flex-initial">02</li>
+            <li class="bg-teal-100 m-5 p-5 flex-auto">03</li>
+            <li class="bg-teal-100 m-5 p-5 flex-1">04</li>
+            <li class="bg-teal-100 m-5 p-5 ">05</li>
+        </ul>
+    </div>
+</body>
+</html>
